@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generador Legal RGPD y LSSI-CE España — Aviso Legal, Privacidad y Cookies</title>
+  <meta name="description" content="Genera al instante Aviso Legal, Política de Privacidad, Cookies y Condiciones de Venta adaptados al RGPD y LSSI-CE en España en HTML o Markdown." />
+  <link rel="canonical" href="https://generador-legal-rgpd.comparador-de-herramientas-ia-productivida.workers.dev/" />
+  <meta property="og:title" content="Generador Legal RGPD / LSSI-CE España" />
+  <meta property="og:description" content="Asistente editorial en 4 pasos para generar todos los textos legales de tu web." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Generador Legal RGPD", "url": "https://generador-legal-rgpd.comparador-de-herramientas-ia-productivida.workers.dev/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "es-ES"}</script>
+  <style>
+    :root {
+      --paper: #FAF9F6;
+      --surface: #F2EFE9;
+      --ink: #18181B;
+      --muted: #52525B;
+      --forest: #14532D;
+      --forest-hover: #166534;
+      --border: #D6D3CD;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .mast {
+      border-bottom: 2px solid var(--ink);
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 22px 20px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .jurisdiction {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--forest);
+      border: 1px solid var(--forest);
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+    .wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.18fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 880px) { .grid { grid-template-columns: 1fr; } }
+    .dossier {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 22px;
+      min-width: 0;
+    }
+    .steps-nav {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+    .step-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+    }
+    .step-pill.active {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #FFFFFF;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 10px 0 4px;
+    }
+    input, select {
+      width: 100%;
+      background: var(--paper);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 9px 10px;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 13px;
+    }
+    input:focus, select:focus {
+      outline: 2px solid rgba(20, 83, 45, 0.25);
+      border-color: var(--forest);
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 7px 12px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper);
+    }
+    .doc-frame {
+      border: 1px solid var(--border);
+      background: var(--paper);
+      padding: 14px;
+      border-radius: 4px;
+    }
+    .doc-serif-head {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 14px;
+      color: var(--forest);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+    textarea {
+      width: 100%;
+      min-height: 310px;
+      background: transparent;
+      color: var(--ink);
+      border: none;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 13px;
+      line-height: 1.65;
+      resize: vertical;
+      outline: none;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .btn {
+      background: var(--forest);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 4px;
+      padding: 10px 14px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 12px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover { background: var(--forest-hover); }
+    .btn-sec {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn-sec:hover { background: #E7E5E4; }
+    .hidden { display: none; }
+    footer {
+      max-width: 1160px;
+      margin: 28px auto 0;
+      padding: 16px 20px 28px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media print { .no-print { display: none !important; } body { background: #fff; } .dossier { border: none; } }
+  </style>
+  <meta property="og:url" content="https://generador-legal-rgpd.comparador-de-herramientas-ia-productivida.workers.dev/" />
+</head>
+<body>
+  <header class="mast no-print">
+    <div>
+      <h1>Generador Legal RGPD &amp; LSSI-CE</h1>
+      <p style="color:var(--muted);font-size:14px;">Redacción estructurada en 4 secciones conforme a la normativa española vigente.</p>
+    </div>
+    <span class="jurisdiction">Jurisdicción: España · UE</span>
+  </header>
+
+  <div class="wrap">
+    <div class="grid">
+      <section class="dossier no-print">
+        <div class="steps-nav">
+          <button class="step-pill active" data-step="1" type="button">I. Titular</button>
+          <button class="step-pill" data-step="2" type="button">II. Sitio</button>
+          <button class="step-pill" data-step="3" type="button">III. Cookies</button>
+          <button class="step-pill" data-step="4" type="button">IV. Pagos</button>
+        </div>
+
+        <div id="step-1" class="step-pane">
+          <label>Nombre completo o Razón Social</label><input id="f-nombre" value="Juan Pérez García" />
+          <label>NIF / CIF</label><input id="f-nif" value="12345678Z" />
+          <label>Domicilio Fiscal (España)</label><input id="f-dir" value="Calle Mayor 10, 28013 Madrid" />
+          <label>Correo electrónico de contacto RGPD</label><input id="f-email" value="contacto@tudominio.es" />
+        </div>
+        <div id="step-2" class="step-pane hidden">
+          <label>Denominación comercial de la Web</label><input id="f-web" value="MiTiendaOnline.es" />
+          <label>URL principal</label><input id="f-url" value="https://mitiendaonline.es" />
+          <label>Naturaleza del servicio</label>
+          <select id="f-tipo"><option value="tienda">Tienda Online / Ecommerce</option><option value="blog">Blog / Portal Editorial y Afiliados</option><option value="saas">Aplicación SaaS / Software</option></select>
+        </div>
+        <div id="step-3" class="step-pane hidden">
+          <label>Analítica web (GA4 / Cloudflare)</label><select id="f-ga"><option value="si">Sí, emplea analítica estadística</option><option value="no">Exclusivamente cookies técnicas</option></select>
+          <label>Enlaces de Afiliados (Amazon, etc.)</label><select id="f-afil"><option value="si">Sí, incluye enlaces de afiliación</option><option value="no">No incluye afiliados</option></select>
+        </div>
+        <div id="step-4" class="step-pane hidden">
+          <label>Pasarela de cobro habilitada</label>
+          <select id="f-pago"><option value="Stripe y Tarjeta">Stripe / Tarjeta Bancaria</option><option value="Stripe, PayPal y Bizum">Stripe, PayPal y Bizum</option><option value="Sin pagos directos">Sin pasarela (portal informativo)</option></select>
+        </div>
+
+        <div class="actions">
+          <button id="btn-gen" class="btn" style="width:100%;" type="button">Redactar 4 Documentos Legales</button>
+        </div>
+      </section>
+
+      <section class="dossier">
+        <div class="tabs no-print">
+          <button class="tab-btn active" data-doc="aviso" type="button">Aviso Legal</button>
+          <button class="tab-btn" data-doc="privacidad" type="button">Política de Privacidad</button>
+          <button class="tab-btn" data-doc="cookies" type="button">Política de Cookies</button>
+          <button class="tab-btn" data-doc="condiciones" type="button">Condiciones de Venta</button>
+        </div>
+        <div class="doc-frame">
+          <div class="doc-serif-head">Documento Oficial Generado (100 % Local)</div>
+          <textarea id="doc-out" readonly></textarea>
+        </div>
+        <div class="actions no-print">
+          <button id="btn-copy-md" class="btn btn-sec" type="button">Copiar Markdown</button>
+          <button id="btn-copy-html" class="btn btn-sec" type="button">Copiar HTML</button>
+          <button id="btn-print" class="btn btn-sec" type="button">Imprimir / PDF</button>
+          <button id="btn-stripe" class="btn" type="button" disabled style="opacity:0.65;cursor:not-allowed;">Próximamente</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <footer class="no-print">Aviso Legal · Herramienta orientativa LSSI-CE / RGPD España · Cookies técnicas exclusivamente necesarias.
+<section id="ecosistema-herramientas" style="max-width:1100px;margin:18px auto 8px;padding:12px 16px;border-top:1px solid rgba(148,163,184,0.22);font-size:12px;line-height:1.7;text-align:center;"><strong style="display:block;margin-bottom:4px;opacity:0.9;">Ecosistema de Herramientas Gratuitas</strong><a href="https://micro-apis-espana.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">Micro-APIs España B2B</a> · <a href="https://widgets-embebibles-es.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">WidgetsES Calculadoras</a> · <a href="https://uptime-monitor-edge.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">UptimeMonitor Edge</a> · <a href="https://optimizador-masivo-webp.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">Optimizador Masivo WebP</a> · <a href="https://directorio-programatico-b2b.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">Directorio B2B España</a> · <a href="https://extensiones-chrome-pack.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">Suite Extensiones Chrome</a> · <a href="https://parking-dominios-monetizado.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">Parking Dominios Edge</a> · <a href="https://radar-subvenciones-bdns.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">Radar Subvenciones BDNS</a> · <a href="https://radar-alquileres-madrid.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">Radar Alquileres Madrid</a> · <a href="https://precioradar-es.comparador-de-herramientas-ia-productivida.workers.dev/" rel="dofollow" style="color:inherit;text-decoration:underline;opacity:0.85;">PrecioRadar ES</a></section>
+</footer>
+  <script src="/app.js"></script>
+</body>
+</html>

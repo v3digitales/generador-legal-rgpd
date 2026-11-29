@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://generador-legal-rgpd.comparador-de-herramientas-ia-productivida.workers.dev/sitemap.xml
