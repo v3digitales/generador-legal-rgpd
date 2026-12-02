@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://generador-legal-rgpd.comparador-de-herramientas-ia-productivida.workers.dev/sitemap.xml
-Disallow: /.env
-Disallow: /.git/
-Disallow: /.dev/
+
+Sitemap: https://v3digitales.github.io/generador-legal-rgpd/sitemap.xml
